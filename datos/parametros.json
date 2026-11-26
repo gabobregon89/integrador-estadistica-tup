@@ -1,0 +1,87 @@
+{
+  "estudiante": "Gabriel Andrés Obregón",
+  "legajo": 31299,
+  "semilla": 31299,
+  "comision": 3,
+  "modalidad": "individual autorizada",
+  "dataset": {
+    "archivo": "garments_worker_productivity.csv",
+    "nombre": "Productivity Prediction of Garment Employees",
+    "fuente": "https://archive.ics.uci.edu/dataset/597/productivity",
+    "doi": "10.24432/C51S6D",
+    "licencia": "CC BY 4.0",
+    "fecha_descarga": "2026-10-05",
+    "unidad_analisis": "registro de productividad agregada de equipo y jornada/fecha",
+    "filas_originales": 1197,
+    "columnas_originales": 15
+  },
+  "roles": {
+    "X": "actual_productivity",
+    "W": "idle_men",
+    "G": "department_clean",
+    "O": "o_3",
+    "B": "B",
+    "U": "team"
+  },
+  "definicion_B": "actual_productivity < targeted_productivity (no alcanzar la meta)",
+  "ordinalidad": {
+    "orden_original": [
+      "Quarter1",
+      "Quarter2",
+      "Quarter3",
+      "Quarter4",
+      "Quarter5"
+    ],
+    "agrupacion_o_3": {
+      "Quarter1": "Inicio",
+      "Quarter2": "Inicio",
+      "Quarter3": "Medio",
+      "Quarter4": "Cierre",
+      "Quarter5": "Cierre"
+    },
+    "categorias_o_3": [
+      "Inicio",
+      "Medio",
+      "Cierre"
+    ]
+  },
+  "variables_derivadas": {
+    "w_grupo_cortes": [
+      0,
+      2,
+      5
+    ],
+    "w_grupo_etiquetas": [
+      "0",
+      "1-2",
+      "3-5",
+      "6 o más"
+    ]
+  },
+  "parte_5": {
+    "n_binomial_hipergeometrica": 10,
+    "repeticiones_simulacion": 10000,
+    "unidad_empirica_U": "team",
+    "poblacion_chica": {
+      "rol": "O",
+      "categoria": "Medio",
+      "fraccion_muestra": 0.2
+    },
+    "n_aproximacion_poisson": 100,
+    "puntos_cdf_binomial_poisson": [
+      20,
+      27,
+      35
+    ]
+  },
+  "calidad": {
+    "duplicados_exactos_eliminar": true,
+    "faltantes_wip": "conservar como NaN; no es un rol de análisis",
+    "valores_X_mayores_1": "conservar y documentar; no recortar sin evidencia"
+  },
+  "resultados_esperados": {
+    "N_limpio": 1197,
+    "K_B": 322,
+    "p_B": 0.26900584795321636
+  }
+}
