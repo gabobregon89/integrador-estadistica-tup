@@ -1,7 +1,7 @@
 # TFI de Probabilidad y Estadística
 
 **Proyecto:** productividad laboral en equipos de confección  
-**Estudiante:** Gabriel Andrés Obregón · **Legajo y semilla:** 31299 · **Comisión:** 3 · **Modalidad:** individual, autorizada por la cátedra.
+**Estudiante:** Gabriel Andrés Obregón · **Legajo y semilla:** 31299 · **Comisión:** 3 ·
 
 ## Ficha de la base
 
@@ -49,29 +49,33 @@ TP_FINAL/
 │   ├── garments_worker_productivity.csv
 │   ├── df_pob.csv
 │   └── parametros.json
-│   └── funciones.py
+├── funciones.py
 ├── notebooks/
 │   └── tfi_legajo_31299.ipynb
 ├── requirements.txt
-├── README.md
+├── README.md             # instrucciones para la versión conectada a GitHub
 └── informe/
     ├── Informe_Integrador_Final.docx
     └── graficos/                 # PNG exportados desde Python con plt.savefig(dpi=150)
 ```
 
-El notebook final con el nombre solicitado es `notebooks/tfi_legajo_31299.ipynb` y contiene una sección Markdown para cada Parte 1–5 del TFI. El informe en `informe/` integra además los TP6 y TP7 de la materia. Se conservaron en la raíz de `TP_FINAL` los archivos anteriores, incluidas las versiones previas del notebook y del informe.
+La versión conectada a GitHub se guarda como `notebooks/tfi_legajo_31299-copia.ipynb`; el notebook original `notebooks/tfi_legajo_31299.ipynb` permanece intacto y contiene una sección Markdown para cada Parte 1–5 del TFI. El informe en `informe/` integra además los TP6 y TP7 de la materia. Se conservaron en la raíz de `TP_FINAL` los archivos anteriores, incluidas las versiones previas del notebook y del informe.
 
 El informe final contiene **8 tablas y 9 figuras**, por debajo de los máximos de 8 tablas y 10 gráficos de la guía. Cada elemento tiene título, unidades y fuente; los gráficos se exportaron con `matplotlib.pyplot.savefig(..., dpi=150)`, no son capturas de pantalla.
 
-## Cómo ejecutar en Google Colab
+## Cómo ejecutar en Google Colab (copia conectada al repositorio)
 
-1. Abrir `notebooks/tfi_legajo_31299.ipynb` en Colab y seleccionar **Entorno de ejecución → Ejecutar todas**.
-2. Cuando se abra el selector, cargar estos tres archivos: `datos/garments_worker_productivity.csv`, `funciones.py` y `datos/parametros.json`.
-3. El notebook importa las funciones, prepara `df_pob`, ejecuta las Partes 1–5, verifica resultados con `assert` y guarda `datos/df_pob.csv` y gráficos en el entorno de Colab.
+1. Subir al repositorio la copia `notebooks/tfi_legajo_31299.ipynb` y guardar este archivo como `README.md` si se decide adoptar esta modalidad. No se modifica ni se reemplaza el notebook original.
+2. Confirmar que el repositorio sea público y que contenga `datos/garments_worker_productivity.csv`, `datos/parametros.json` y `funciones.py` en la raíz del proyecto.
+3. Abrir la copia desde GitHub con **Open in Colab** o desde Google Colab mediante **Archivo → Abrir notebook → GitHub**, buscando `gabobregon89/integrador-estadistica-tup` y seleccionando `notebooks/tfi_legajo_31299.ipynb`.
+4. En Colab, seleccionar **Entorno de ejecución → Ejecutar todas**. La primera celda clona automáticamente el repositorio y carga el CSV, las funciones y los parámetros; no se requiere subirlos manualmente.
+5. El notebook prepara `df_pob`, ejecuta las Partes 1–5, verifica resultados con `assert` y genera la base limpia y los gráficos en el espacio temporal de Colab. Para conservar esos resultados, descargarlos antes de cerrar la sesión.
+
+La conexión usa la URL pública del repositorio, no requiere token ni credenciales. Si el repositorio se vuelve privado, la clonación automática fallará y habrá que cambiar la forma de acceso.
 
 Dependencias probadas con Python 3.12.14: pandas, NumPy, matplotlib y SciPy; las versiones se encuentran en `requirements.txt`. Colab incluye estas bibliotecas habitualmente. Si se instala el entorno localmente, ejecutar `pip install -r requirements.txt`.
 
 ## Alcance para la exposición
 
-El notebook conserva el desarrollo completo de las Partes 1–5, aunque la exposición oral prevista se enfoque hasta la Parte 4. En todas las partes B mantiene el mismo significado —no alcanzar la meta— para que las probabilidades, simulaciones y conclusiones sean comparables.
+El notebook conserva el desarrollo completo de las Partes 1–5. En todas las partes B mantiene el mismo significado —no alcanzar la meta— para que las probabilidades, simulaciones y conclusiones sean comparables.
 
